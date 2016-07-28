@@ -1,6 +1,4 @@
-1. Given an array of distinct integer values, count the number of pairs of integers that
-have difference k. For example, given the array {1, 7, 5, 9, 2, 12, 3} and the difference
-k = 2, there are four pairs with difference 2: (1, 3), (3, 5), (5, 7), (7, 9).
+1. Given an array of distinct integer values, count the number of pairs of integers that have difference k. For example, given the array {1, 7, 5, 9, 2, 12, 3} and the difference k = 2, there are four pairs with difference 2: (1, 3), (3, 5), (5, 7), (7, 9).
     <details> 
     <summary>Show Answer</summary>
     ```
@@ -11,8 +9,7 @@ k = 2, there are four pairs with difference 2: (1, 3), (3, 5), (5, 7), (7, 9).
 3. A ransom note can be formed by cutting words out of a magazine to form a new
 sentence. How would you figure out if a ransom note (represented as a string) can be formed
 from a given magazine (string)?
-4. Design an algorithm to print all permutations of a string. For simplicity, assume all char-
-acters are unique.
+4. Design an algorithm to print all permutations of a string. For simplicity, assume all characters are unique.
 5. Numbers are randomly generated and stored into an (expanding) array. How would
 you keep track ofthe median?
 6. Given two sorted arrays, find the number of elements in common. The arrays are the same length
