@@ -21,7 +21,6 @@ and each has all distinct elements.
     | B     | 17 | 35 | 39 | 40 | 55 | 58 | 60 |
 
 7. Implement an algorithm to determine if a string has all unique characters.  What if you cannot use additional data structures?
-8.Check Permutation: Given two strings, write a method to decide if one is a permutation of the
-other.
-[Solution](https://github.com/bobjunior/programming-interview-prep/blob/master/questions/code/8/PermutationCheck.java)
+8. Check Permutation: Given two strings, write a method to decide if one is a permutation of the
+other. [Solution](https://github.com/bobjunior/programming-interview-prep/blob/master/questions/code/8/PermutationCheck.java)
 9. 
