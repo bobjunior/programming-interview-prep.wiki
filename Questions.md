@@ -26,9 +26,9 @@ other.
     <details> 
     <summary>Show Answer</summary>
     ```
-import java.util.Arrays;
+    import java.util.Arrays;
 
-class PermutationCheck {
+    class PermutationCheck {
 
         public static boolean Brute (String s1, String s2) {
                 char[] c1 = s1.toCharArray();
