@@ -1,10 +1,5 @@
 1. Given an array of distinct integer values, count the number of pairs of integers that have difference k. For example, given the array {1, 7, 5, 9, 2, 12, 3} and the difference k = 2, there are four pairs with difference 2: (1, 3), (3, 5), (5, 7), (7, 9).
-    <details> 
-    <summary>Show Answer</summary>
-    ```
-    Code here
-    ```
-    </details>
+[Solution](https://github.com/bobjunior/programming-interview-prep/blob/master/questions/code/1/DiffPairs.java)
 2. Print all positive integer solution to the equation a^3 + b^3 = c^3 + d^3 where a,b,c, and d are integers between 1 and 1000.
 3. A ransom note can be formed by cutting words out of a magazine to form a new
 sentence. How would you figure out if a ransom note (represented as a string) can be formed
@@ -22,5 +17,6 @@ and each has all distinct elements.
 
 7. Implement an algorithm to determine if a string has all unique characters.  What if you cannot use additional data structures?
 8. Check Permutation: Given two strings, write a method to decide if one is a permutation of the
-other. [Solution](https://github.com/bobjunior/programming-interview-prep/blob/master/questions/code/8/PermutationCheck.java)
+other.
+[Solution](https://github.com/bobjunior/programming-interview-prep/blob/master/questions/code/8/PermutationCheck.java)
 9. 
