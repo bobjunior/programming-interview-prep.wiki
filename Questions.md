@@ -4,7 +4,7 @@
     ```
     Code here
     ```
-  </details>
+    </details>
 2. Print all positive integer solution to the equation a^3 + b^3 = c^3 + d^3 where a,b,c, and d are integers between 1 and 1000.
 3. A ransom note can be formed by cutting words out of a magazine to form a new
 sentence. How would you figure out if a ransom note (represented as a string) can be formed
@@ -82,4 +82,4 @@ other.
         }
     }
     ```
-  </details>
+    </details>
